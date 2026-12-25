@@ -1,20 +1,33 @@
-# 이호진 · 개발과 학습 기록
+# 이호진
 
-Python으로 작은 프로그램을 만들고, 게임·데이터 분석·딥러닝으로 확장하며 배운 내용을 기록합니다.
+금오공과대학교 인공지능공학전공
 
-**[프로젝트 포트폴리오 →](https://github.com/ghwls9896/portfolio)**  
-소스, 실행 방법, 실제 구현 화면, 실험 결과의 해설을 프로젝트별로 정리했습니다.
+[Notion](https://app.notion.com/p/1d9ffd22469948029b64a6f2ce18058a) · [프로젝트 및 공부 기록](https://github.com/ghwls9896/portfolio)
 
-| 관심 분야 | 대표 기록 |
-|---|---|
-| 애플리케이션 | [Huffman 압축](https://github.com/ghwls9896/portfolio/tree/main/projects/huffman) · [Chicken POS](https://github.com/ghwls9896/portfolio/tree/main/projects/chicken-pos) |
-| 게임 | [Unity 결석](https://github.com/ghwls9896/portfolio/tree/main/projects/project-absence) · [Pygame 카드 게임](https://github.com/ghwls9896/portfolio/tree/main/projects/number-card) |
-| 서비스 | [Flutter 실시간 채팅](https://github.com/ghwls9896/portfolio/tree/main/projects/realtime-chat) · [주택 가격 분석 앱](https://github.com/ghwls9896/portfolio/tree/main/projects/house-prices) |
-| 데이터 분석 | [DengAI](https://github.com/ghwls9896/portfolio/tree/main/studies/dengai) · [분석 과제](https://github.com/ghwls9896/portfolio/tree/main/studies/data-analysis) |
-| 딥러닝 | [STL-10 전이학습](https://github.com/ghwls9896/portfolio/tree/main/studies/stl10) · [RNN/LSTM 심화 노트](https://github.com/ghwls9896/portfolio/tree/main/studies/deep-learning-advanced) |
+## 프로젝트
 
-[전체 학습 지도](https://github.com/ghwls9896/portfolio/blob/main/STUDY-MAP.md) · [노션 포트폴리오](https://app.notion.com/p/1d9ffd22469948029b64a6f2ce18058a)
+### [CampusCommons](https://github.com/ghwls9896/CampusCommons)
 
-기존 기록: [1학년](https://github.com/ghwls9896/1_grade) · [2학년](https://github.com/ghwls9896/2_grade) · [게임](https://github.com/ghwls9896/game)
+Unity 6 기반 팀 프로젝트. 전체 공간과 탈출룸을 담당했습니다. 추격 AI, 배전함 복구, 학교 씬 관련 작업을 팀 검토를 거쳐 병합했습니다.
 
-수업 실습·팀 과제·개발 중인 프로젝트를 포함합니다. 각 문서에 현재 구현 범위와 출처를 구분했습니다. `DataScience`는 PinkWink 교재 저장소의 포크입니다.
+[추격·배전함 PR #37](https://github.com/ghwls9896/CampusCommons/pull/37) · [학교 씬 PR #39](https://github.com/ghwls9896/CampusCommons/pull/39)
+
+### 냉장메이트
+
+냉장고 사진으로 재료를 등록하고 레시피를 추천하는 웹앱. 수업 팀 프로젝트에서 앱과 MVP를 담당했습니다. 아직 공개 저장소는 없습니다.
+
+### [허프만 압축기](https://github.com/ghwls9896/portfolio/tree/main/projects/huffman)
+
+Python으로 바이트 빈도에 따라 파일을 압축하고 복원하는 과제. Tkinter GUI와 CLI를 포함합니다.
+
+### [치킨 POS](https://github.com/ghwls9896/portfolio/tree/main/projects/chicken-pos)
+
+PyQt6와 JSON으로 주문, 재고 차감, 판매 기록을 관리하는 학습 프로젝트. 실제 결제 시스템과는 연결하지 않았습니다.
+
+## 공부 기록
+
+[딥러닝 (STL-10)](https://github.com/ghwls9896/portfolio/tree/main/studies/stl10) · [DengAI](https://github.com/ghwls9896/portfolio/tree/main/studies/dengai) · [전체 학습 자료](https://github.com/ghwls9896/portfolio/blob/main/STUDY-MAP.md)
+
+[1학년](https://github.com/ghwls9896/1_grade) · [2학년](https://github.com/ghwls9896/2_grade)
+
+`DataScience`는 PinkWink 교재 저장소의 포크입니다.
